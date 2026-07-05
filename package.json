@@ -1,0 +1,7 @@
+{
+  "name": "persona-bot",
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^1.0.0"
+  }
+}
