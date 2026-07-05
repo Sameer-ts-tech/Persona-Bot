@@ -2,6 +2,8 @@
 
 An AI-powered chatbot that uses Google's Gemini LLM to simulate conversations with **Hitesh Choudhary** and **Piyush Garg**. The bot closely mimics each person's communication style, teaching approach, and personality based on their publicly available content.
 
+🔗 **Live Demo:** [https://persona-bot-cs2x.vercel.app](https://persona-bot-cs2x.vercel.app)
+
 ## ✨ Features
 
 - 🎭 **Dual Persona Mode** — Switch between Hitesh Choudhary and Piyush Garg mid-conversation
